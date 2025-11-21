@@ -1,14 +1,66 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-   <section id="submit">
-        <h1>Inicie sua viajem</h1>
-   </section>
+<html lang="pt-br">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Confirmação de Viagem</title>
+        <link rel="stylesheet" href="csstest.css">
+    </head>
+    <body>
+            <div id="form-result" aria-hidden="true">
+                <article class="cartao" role="dialog" aria-label="confirmação de viagem" aria-modal="true">
+                    <section class="painel-esq">
+                        <h1>Confirmação</h1>
+                        <p class="sub">Revise os detalhes abaixo antes de finalizar sua viagem.</p>
 
-</body>
+                        <div class="linha">
+                            <div class="rotulo">Nome</div>
+                            <div id="nome" class="valor">{{nome}}</div>
+                        </div>
+
+                        <div class="linha">
+                            <div class="rotulo">Sobrenome</div>
+                            <div id="sobrenome"
+                                class="valor">{{sobrenome}}</div>
+                        </div>
+
+                        <div class="linha">
+                            <div class="rotulo">Email</div>
+                            <div id="email"
+                                class="valor valor--pequeno">{{email}}</div>
+                        </div>
+
+                        <div class="linha"
+                            style="border-bottom:0;padding-bottom:0">
+                            <div class="rotulo">Mensagem</div>
+                            <div id="mensagem"
+                                class="valor valor--pequeno">{{mensagem}}</div>
+                        </div>
+
+                        <div class="acoes" style="margin-top:22px">
+                            <button id="confirm-btn" class="botao botao--primario"
+                                type="button">Finalizar Reserva</button>
+                            <button id="edit-btn" class="botao botao--sec"
+                                type="button">Editar</button>
+                        </div>
+                    </section>
+
+                    <aside class="painel-dir" aria-hidden="false">
+                        <div style="width:100%">
+                            <img src="./img/retorne_terra 12.jpg" alt="Viagem"
+                                class="imagem">
+                        </div>
+                        <div>
+                            <div class="resumo-titulo">Resumo Rápido</div>
+                            <div class="detalhe">Passagem: Suborbital • Duração:
+                                10
+                                min
+                                • Janela: Manhã</div>
+
+                        </div>
+                    </aside>
+                </article>
+            </div>
+
+    </body>
 </html>
